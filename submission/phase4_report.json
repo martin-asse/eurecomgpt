@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-wazrdvtzxq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-512013-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-3b5912",
+    "chat_replies": 3,
+    "instance": "b12e1839",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " gentleman.\n\nAUFIDIUS:\nO, you read.\n\nROMEO:\nIt pay noble that be shopers you? yo",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "39d5e7ad",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
